@@ -2,6 +2,8 @@
 
 The Gradio app uses a TensorFlow model to classify photos as cats or dogs. Open **PowerShell in the folder containing this README** to run the commands below.
 
+DATASET LINK - https://drive.google.com/drive/folders/1xihNlM57VoNhxekIU22lEuo0MBIxyexF?usp=sharing
+
 ## 1. Project structure
 
 Keep `Dataset/` and the inner `cats_and_dogs_filtered/` folder side by side. The scripts locate the images relative to their own files.
